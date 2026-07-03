@@ -1,44 +1,190 @@
-# frontend
+# 🎓 SkillSync
 
-This template should help get you started developing with Vue 3 in Vite.
+Smart Study Partner Recommendation System
 
-## Recommended IDE Setup
+---
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## Tech Stack
 
-## Recommended Browser Setup
+| Layer | Technology |
+|--------|------------|
+| Frontend | Vue 3, Vite, Vue Router 4 |
+| Backend | Node.js, Express.js |
+| Database | PostgreSQL |
+| ORM | Sequelize |
+| Authentication | JWT + bcrypt |
+| UI | Bootstrap 5 |
+| Alert | SweetAlert2 |
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+---
 
-## Customize configuration
+## Modules
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+| Module | Description |
+|---------|-------------|
+| Authentication | Login, Register, JWT Authentication |
+| Profile | Edit profile, university, major, semester |
+| Assessment | Quiz untuk mengukur level skill |
+| Learning Goal | Menentukan target pembelajaran |
+| Availability | Menentukan jadwal belajar |
+| Matchmaking | Rekomendasi partner berdasarkan compatibility |
+| Partner Request | Mengirim & menerima permintaan partner | COMING SOOON 
+| Workspace | Ruang kolaborasi partner belajar | COMING SOON
+| Notification | Notifikasi request dan partner | COMING SOON
 
-## Project Setup
+---
 
-```sh
+## Matchmaking Criteria
+
+| Criteria | Weight |
+|----------|-------:|
+| Skill Compatibility | 40% |
+| Learning Goal | 20% |
+| Partner Mode | 15% |
+| Availability | 15% |
+| Context (University, Major, Semester) | 10% |
+
+---
+
+## Quick Start
+
+### 1. Database Setup
+
+Import database PostgreSQL kemudian jalankan schema atau migration.
+
+```sql
+CREATE DATABASE skillsync;
+```
+
+---
+
+### 2. Backend
+
+```bash
+cd backend
+
 npm install
 ```
 
-### Compile and Hot-Reload for Development
+Buat file **.env**
 
-```sh
+```env
+PORT=5000
+
+DB_HOST=aws-1-ap-northeast-2.pooler.supabase.com
+DB_PORT=6543
+DB_NAME=postgres
+DB_USER=postgres.pnxfdgxlkwopyqijrhns
+DB_PASSWORD=RainaN_130903
+JWT_SECRET=skillsync_secret
+```
+
+Jalankan server
+
+```bash
 npm run dev
 ```
 
-### Compile and Minify for Production
+API berjalan di
 
-```sh
-npm run build
+```
+http://localhost:5000
 ```
 
-### Lint with [ESLint](https://eslint.org/)
+---
 
-```sh
-npm run lint
+### 3. Frontend
+
+```bash
+cd frontend
+
+npm install
+
+npm run dev
 ```
+
+Aplikasi berjalan di
+
+```
+http://localhost:5173
+```
+
+---
+
+## Demo Accounts
+
+| Role | Email | Password |
+|------|-------|----------|
+| User | rain@gmail.com | 12345678 |
+| User | michell@gmail.com | 12345678 |
+| User | gita@gmail.com | 12345678 |
+
+---
+
+## Folder Structure
+
+```
+SkillSync
+│
+├── backend
+│   ├── src
+│   │   ├── config
+│   │   ├── helpers
+│   │   ├── middleware
+│   │   ├── models
+│   │   ├── routes
+│   │   ├── services
+│   │   ├── utils
+│   │   └── validators
+│   ├──app.js
+│   ├──serve.js
+│   └──package.json
+│
+├── frontend
+│   ├── src
+│   │   ├── api
+│   │   ├── assets
+│   │   ├── components
+│   │   ├── router
+│   │   ├── stores
+│   │   └── views
+│   │
+│   └── vite.config.js
+│
+└── README.md
+```
+
+---
+
+## Compatibility Formula
+
+```
+Compatibility Score
+
+=
+
+Skill Score
++
+Learning Goal Score
++
+Partner Mode Score
++
+Availability Score
++
+Context Score
+```
+
+Maximum Score = **100**
+
+---
+
+## Authors
+
+**Nayla Raina Nazhirah 411231018**
+**Michell Grace Langi 411231203**
+**Brigita Juniati Mendrofa 411231153**
+
+Universitas Dian Nusantara
+
+---
+
