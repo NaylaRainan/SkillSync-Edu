@@ -28,10 +28,10 @@ Smart Study Partner Recommendation System
 | Learning Goal | Menentukan target pembelajaran |
 | Availability | Menentukan jadwal belajar |
 | Matchmaking | Rekomendasi partner berdasarkan compatibility |
-| Partner Request | Mengirim & menerima permintaan partner | COMING SOOON 
-| Workspace | Ruang kolaborasi partner belajar | COMING SOON
-| Notification | Notifikasi request dan partner | COMING SOON
-
+| Partner Request | Mengirim & menerima permintaan partner COMING SOOON  | 
+| Workspace | Ruang kolaborasi partner belajar (COMING SOON) | 
+| Notification | Notifikasi request dan partner COMING SOON
+ | 
 ---
 
 ## Matchmaking Criteria
